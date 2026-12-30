@@ -59,7 +59,7 @@
 				<div class="portrait-glow" aria-hidden="true"></div>
 				<div class="portrait-frame">
 					<img
-						src="/Sok_RithPanha_Photo.jpg"
+						src="/Sok_RithPanha_Photo.png"
 						alt={i18n.t(profile.altName)}
 						width="800"
 						height="800"
