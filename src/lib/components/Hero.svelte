@@ -185,7 +185,6 @@
 		overflow: hidden;
 		border: 1px solid var(--line-strong);
 		border-radius: 1.75rem;
-		background: var(--surface);
 		box-shadow:
 			0 2.25rem 5rem rgba(65, 42, 25, 0.18),
 			0 0.5rem 1.25rem rgba(65, 42, 25, 0.12);
